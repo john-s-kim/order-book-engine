@@ -1,0 +1,12 @@
+# Gradle
+.gradle/
+build/
+# Java
+*.class
+out/
+# IDEs
+.idea/
+*.iml
+.vscode/
+# macOS
+.DS_Store
